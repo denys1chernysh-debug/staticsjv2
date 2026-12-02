@@ -1,8 +1,12 @@
 // =====================================================
 // CONFIGURATION - Gets from config.js
 // =====================================================
-const DEFAULT_WISP = "wss://my-wisp.denys-1-chernysh.workers.dev/";
-const WISP_SERVERS = [{ name: "My Wisp", url: "wss://my-wisp.denys-1-chernysh.workers.dev/" }];
+const DEFAULT_WISP = "wss://wisp.mercurywork.shop/";
+const WISP_SERVERS = [
+  { name: "Mercury", url: "wss://wisp.mercurywork.shop/" },
+  { name: "GLSeries", url: "wss://glseries.net/wisp/" },
+  { name: "Anura", url: "wss://anura.pro/" }
+];
 
 
 // Initialize default proxy server if not set
